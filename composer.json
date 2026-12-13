@@ -1,6 +1,6 @@
 {
     "name": "microweber-templates/burger",
-    "description": "Burger \u2014 a thin child of the Base template.",
+    "description": "Burger — a thin child of the Base template.",
     "type": "microweber-template",
     "authors": [
         {
@@ -16,11 +16,6 @@
         "child",
         "base"
     ],
-    "autoload": {
-        "psr-4": {
-            "Templates\\Burger\\": ""
-        }
-    },
     "extra": {
         "preview_url": "https://templates.microweber.com/burger/public"
     },
