@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/burger/public"
+        "preview_url": "https://templates.microweber.com/burger/public",
+        "target-dir": "Burger"
     },
-    "target-dir": "Burger"
+    "license": "MIT"
 }
