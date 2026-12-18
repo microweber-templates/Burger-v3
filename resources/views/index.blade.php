@@ -1,7 +1,7 @@
 @extends('templates.base::layouts.master')
 
 @section('head')
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:500,600|Source+Sans+3:400,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald:400,500,600|Jost:400|Source+Sans+3:400,600&display=swap">
 <style>
     body.Burger .navigation-holder,
     body.Burger .footer-background,
@@ -58,12 +58,21 @@
     .bh-hero p { margin: 0; font-size: 22px; }
     .bh-story { padding: 70px 20px; text-align: center; }
     .bh-mark { color: #ffae00; margin-bottom: 12px; }
-    .bh-story h2 { margin: 0 0 16px; font-size: 42px; letter-spacing: 0.03em; color: #1c1c1c; }
+    .bh-story h2 {
+        margin: 0 auto 16px;
+        max-width: 609px;
+        font-size: 64px;
+        font-weight: 400;
+        line-height: 96px;
+        letter-spacing: 0.03em;
+        color: #1c1c1c;
+    }
     .bh-story p { margin: 0 auto; max-width: 640px; color: #333; font-size: 20px; line-height: 1.5; }
     .bh-menu-band {
         min-height: 450px;
         display: flex;
-        align-items: flex-end;
+        align-items: center;
+        justify-content: center;
         background: #222 center / cover no-repeat;
         position: relative;
     }
@@ -72,11 +81,15 @@
         position: relative;
         z-index: 1;
         margin: 0;
-        padding: 48px 8vw 56px;
+        padding: 0;
+        width: fit-content;
         color: #fff;
+        font-family: Jost, sans-serif;
         font-size: 92px;
-        font-weight: 500;
-        letter-spacing: 0.02em;
+        font-weight: 400;
+        line-height: 133px;
+        letter-spacing: normal;
+        text-align: center;
     }
     .bh-dishes-wrap { background: #333; padding: 36px 0 48px; }
     .bh-dishes {
@@ -84,9 +97,10 @@
         margin: 0 auto;
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        gap: 8px 24px;
+        column-gap: 24px;
+        row-gap: 106px;
     }
-    .bh-dishes h3 { margin: 0 0 8px; color: #fff; font-size: 22px; font-weight: 500; }
+    .bh-dishes h3 { margin: 0 0 8px; color: #fff; font-size: 16px; font-weight: 500; }
     .bh-dishes p { margin: 0; color: #fff; line-height: 1.55; }
     .bh-gallery { background: #333; padding: 48px 0 36px; position: relative; }
     .bh-slide { display: none; justify-content: center; }
@@ -112,7 +126,7 @@
         width: min(1200px, calc(100% - 24px));
         margin: 0 auto;
     }
-    .bh-contact h2 { color: #fff; font-size: 36px; margin: 0 0 16px; }
+    .bh-contact h2 { color: #fff; font-size: 52px; margin: 0 0 16px; }
     .bh-contact p, .bh-contact a { color: #fff; font-size: 20px; margin: 0 0 8px; display: block; }
     .bh-contact a { color: #ffc800; }
     .bh-social { display: flex; gap: 16px; margin-top: 18px; }
@@ -128,7 +142,7 @@
     .bh-map { min-height: 400px; background: #222; }
     .bh-map iframe { width: 100%; height: 100%; min-height: 400px; border: 0; display: block; }
     .bh-cta { background: #333; text-align: center; padding: 64px 20px 28px; }
-    .bh-cta h2 { color: #fff; font-size: 36px; max-width: 760px; margin: 0 auto 28px; line-height: 1.3; }
+    .bh-cta h2 { color: #fff; font-size: 52px; max-width: 760px; margin: 0 auto 28px; line-height: 78px; }
     .bh-call {
         display: inline-block;
         background: #ffae00;
