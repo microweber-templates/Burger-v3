@@ -140,7 +140,7 @@
     }
     .bh-social svg { width: 36px; height: 36px; display: block; fill: currentColor; }
     .bh-map { min-height: 400px; background: #222; }
-    .bh-map iframe { width: 100%; height: 100%; min-height: 400px; border: 0; display: block; }
+    .bh-map img { width: 100%; height: 100%; min-height: 400px; border: 0; display: block; object-fit: cover; }
     .bh-cta { background: #333; text-align: center; padding: 64px 20px 28px; }
     .bh-cta h2 { color: #fff; font-size: 52px; max-width: 760px; margin: 0 auto 28px; line-height: 78px; }
     .bh-call {
@@ -270,7 +270,7 @@
                 </div>
             </div>
             <div class="bh-map">
-                <iframe title="Map" src="https://maps.google.com/maps?q=One+Infinite+Loop,+Cupertino,+CA+95014&amp;z=14&amp;output=embed"></iframe>
+                <img alt="Map of One Infinite Loop, Cupertino" src="{{ template_asset('img/map-cupertino.jpg') }}">
             </div>
         </div>
     </section>
