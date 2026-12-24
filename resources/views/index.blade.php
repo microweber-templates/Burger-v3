@@ -192,6 +192,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="bh-page">
     <header class="bh-header">
         <div class="bh-bar">
@@ -351,4 +352,5 @@
 })();
 </script>
 
+</div>
 @endsection
